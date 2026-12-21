@@ -7,3 +7,7 @@
 底图、地标与图鉴图像参考 [LeonidaPedia](https://leonidapedia.wiki/downloads/images)，点位参考 [GTA6 GPS](https://gta6gps.com/zh) 与 [LeonidaPedia](https://leonidapedia.wiki/downloads/maps)。实机截图和攻略出处见各条目。游戏名称、商标和素材归各自权利人所有。本项目与 Rockstar Games 和 Take-Two 没有关联。
 
 资料整理于 2026 年 12 月 21 日。
+
+## 地图显示
+
+[街道和卫星原始底图](https://leonidapedia.wiki/downloads/maps)均为 14,336 × 16,384 像素。浏览器先显示概览，再按视口读取高清图块。街道图近距离显示从原始底图提取并简化的轮廓，位置按原图标定。轮廓是示意，无法补充底图未包含的细节。

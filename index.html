@@ -127,7 +127,7 @@ html:not(.booted) #modal,html:not(.booted) #flash,html.booted #paper{display:non
 #paper .psrc a{text-decoration:underline}
 @media screen{#paper .pentry{content-visibility:auto;contain-intrinsic-size:auto 370px}}
 @media (max-width:365px){#paper .pnote{font-size:11px}#paper .ptabs a{font-size:13px}}
-</style><style>.loadlinks{display:flex;gap:10px;margin:3px 0 15px}.loadlinks a{border-radius:10px;padding:10px;text-align:center;flex:1;font-size:14px;font-weight:600;background:#ede9e7}#paper .loadlinks a:first-child{color:white;background:#282342}#pdflink{color:#9a2048;font-size:13px;text-decoration:none;font-weight:650}@media(max-width:389px){#maps{display:none}header>div{gap:5px}}@media(max-width:345px){#pdflink{display:none}}</style></head>
+</style><style>.loadlinks{display:flex;gap:10px;margin:3px 0 15px}.loadlinks a{border-radius:10px;padding:10px;text-align:center;flex:1;font-size:14px;font-weight:600;background:#ede9e7}#paper .loadlinks a:first-child{color:white;background:#282342}#pdflink{color:#9a2048;font-size:13px;text-decoration:none;font-weight:650}@media(max-width:389px){#maps{display:none}header>div{gap:5px}}@media(max-width:345px){#pdflink{display:none}}</style><style>.mlabel.minorPOI{font-weight:650;color:#50445c;opacity:1;text-shadow:-1px 0 white,1px 0 white,0 -1px white,0 1px white,0 1px 4px white}.satellite .mlabel.minorPOI{color:#fff;opacity:1;text-shadow:0 1px 2px black,0 0 4px #000,-1px 0 2px #111}</style></head>
 <body><div id="paper"><div id="pstart"><div class="ptop"><b><i>GTA 6</i>隐藏探索图鉴</b><span id="loadingState">隐藏探索地图</span><script>document.getElementById("loadingState").textContent="互动地图加载中"</script></div>
  <div class="pcover"><div class="loadlinks"><a href="./read.html">查看全部图文</a><a href="./guide.pdf" target="_blank" rel="noopener">手机 PDF</a></div><div class="pmap"><img alt="14 辆隐藏车在全图的位置" width="1360" height="1228" src="./cars.jpg"><a href="./read.html#i-car-143" style="left:1%;top:1.07%;width:18%;height:13%" aria-label="查看第1辆车"></a><a href="./read.html#i-car-16" style="left:1%;top:15.00%;width:18%;height:13%" aria-label="查看第2辆车"></a><a href="./read.html#i-car-2" style="left:1%;top:28.93%;width:18%;height:13%" aria-label="查看第3辆车"></a><a href="./read.html#i-car-49" style="left:1%;top:42.86%;width:18%;height:13%" aria-label="查看第4辆车"></a><a href="./read.html#i-car-8" style="left:1%;top:56.79%;width:18%;height:13%" aria-label="查看第5辆车"></a><a href="./read.html#i-car-64" style="left:1%;top:70.71%;width:18%;height:13%" aria-label="查看第6辆车"></a><a href="./read.html#i-car-111" style="left:1%;top:84.64%;width:18%;height:13%" aria-label="查看第7辆车"></a><a href="./read.html#i-car-48" style="left:81%;top:1.07%;width:18%;height:13%" aria-label="查看第8辆车"></a><a href="./read.html#i-car-96" style="left:81%;top:15.00%;width:18%;height:13%" aria-label="查看第9辆车"></a><a href="./read.html#i-car-1" style="left:81%;top:28.93%;width:18%;height:13%" aria-label="查看第10辆车"></a><a href="./read.html#i-car-0" style="left:81%;top:42.86%;width:18%;height:13%" aria-label="查看第11辆车"></a><a href="./read.html#i-car-5" style="left:81%;top:56.79%;width:18%;height:13%" aria-label="查看第12辆车"></a><a href="./read.html#i-car-152" style="left:81%;top:70.71%;width:18%;height:13%" aria-label="查看第13辆车"></a><a href="./read.html#i-car-15" style="left:81%;top:84.64%;width:18%;height:13%" aria-label="查看第14辆车"></a></div>
  <div class="pnote"><b>14 辆隐藏车</b><span>点击两侧的车图查看获取方法</span></div></div></div></div><div class="shell">
@@ -260,7 +260,7 @@ $('list').querySelector('[data-id="'+id+'"] [data-do="'+a+'"]')?.focus({preventS
 function modal(t,h){$('modalTitle').textContent=t;$('body').innerHTML=h;$('modal').showModal()}
 $('close').onclick=()=>$('modal').close();
 $('modal').onclick=e=>{if(e.target===$('modal')){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close()}};
-$('maps').onclick=()=>modal('地图与资料','<p><a href="./read.html">查看图文版 ↗</a>　<a href="./guide.pdf">手机 PDF ↗</a></p><p>本地图使用 LeonidaPedia 底图与游戏图鉴图片，位置来自 GTA6 GPS 社区与 LeonidaPedia。红色虚线圈为参考范围，可能是触发地或相关店铺。下列资料需联网浏览。按地点或条目下的英文名查找，图鉴勾选与外站进度各自独立。</p>'+
+$('maps').onclick=()=>modal('地图与资料','<p><a href="./read.html">查看图文版 ↗</a>　<a href="./guide.pdf">手机 PDF ↗</a></p><p>街道和卫星底图均按区域加载，放大街道图可看道路、建筑轮廓。底图与游戏图鉴图片来自 LeonidaPedia，位置来自 GTA6 GPS 社区与 LeonidaPedia。红色虚线圈为参考范围，可能是触发地或相关店铺。下列资料需联网浏览。按地点或条目下的英文名查找，图鉴勾选与外站进度各自独立。</p>'+
 [['https://leonidapedia.wiki/downloads/maps','底图与地标 · LeonidaPedia'],['https://leonidapedia.wiki/downloads/images','车辆、武器与收集品图鉴照'],['https://gta6gps.com/zh','中文互动地图 · 地点与路线'],['https://everyeasteregg.com/map','彩蛋地图 · 实心点标位置，虚线圈标范围'],['https://alcasthq.com/gta-6-standout-vehicles/','特殊载具 · 按系列查漏'],['https://mappulse.gg/gta-6/unique-weapons','武器地图 · 查询变体位置'],['https://leonidex.app/collectibles/clothing-pickups/','衣物图册 · 服装与装备位置'],['https://www.powerpyx.com/gta-6-100-completion-checklist-guide/','100% 完成度 · 条件清单'],['https://www.powerpyx.com/gta-6-how-to-save/','存档说明 · 手动档与自动档']].map(a=>anchor(...a)).join('')+
 '<p>按 2026 年 12 月 21 日可检索的主机故事模式资料整理，未逐项实机复现。名称为中文描述搭配英文检索词。随机事件、补丁和版本可能影响获取。彩蛋仍在发现中，未收齐所有车辆、服饰和地图秘密。</p><p>每条都附对应来源，媒体与玩家资料的分类和数量可能不同。若链接只打开文章顶部，可以用条目英文名在页内搜索。外站可能包含剧透。</p>');
 $('log').onclick=()=>{
@@ -271,7 +271,7 @@ $('file').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>
 };
 const {pins,labelData,imKeys,routes,imData,baseMaps}=JSON.parse(document.getElementById("geo").textContent);
 const mcatNames={all:'全部',car:'载具',gun:'武器',egg:'彩蛋',loot:'收集',wear:'服饰',look:'造型',key:'密室'};
-const blobimgs={};
+const blobimgs={};labelData.push(...[["Manatee Motel",-3017,-4114,"poi"],["Janjak's Garage",-1270,1206,"poi"],["Parlor Apartments",-1340,702,"poi"],["Casa Guardia",-1134,389,"poi"],["Slator Towing Inc",-1434,-1344,"poi"],["Weed Grow",-1360,7115,"poi"],["Fishing Shacks",-4505,-4432,"poi"],["June Warehouse",-6501,3558,"poi"],["Vespucci Mansion",489,1212,"poi"],["Farm Fix Meth Lab",-1201,3728,"poi"],["Stash House",-6359,4321,"poi"],["Industrial Weed Grow",-5337,-1176,"poi"],["Leonida Carrier Warehouse",-2349,693,"poi"],["La Perle Trap House",-789,1709,"poi"],["Watson Bay Safehouse",-4576,-2932,"poi"],["Irons Building Supply",-3023,3966,"poi"],["Ocean Beach Lab",1804,601,"poi"],["Southside Trap House",-1720,-2157,"poi"],["Illegal Sneaker Trade",-1001,1489,"poi"],["Nova Auto Junkyard",-2491,-3373,"poi"],["Hog Stars Garage",-2777,4062,"poi"],["Sunrise RV Park",-3479,-4494,"poi"],["Kingpin Bowling",-6388,3216,"poi"],["Saber Shipping Facility",-1541,579,"poi"],["Sound4Sound Studio",-398,1923,"poi"],["Mill Station Radar Base",-4949,-2548,"poi"],["Kamar Devon Community Center",-1692,-1956,"poi"],["La Cascara Motel",-6864,3958,"poi"],["Carter Mining Boathouse",-3890,8591,"poi"],["Palmer Fishing Warehouse",-5356,-3132,"poi"],["Walker Farm",-4717,4152,"poi"],["Saber Shipping Yard",-1422,182,"poi"],["Quickscope",-648,216,"poi"],["Tequesta Guns",-1177,-1198,"poi"],["R. Willis Jr. Supplies",-3163,6957,"poi"],["Jackson Firearms",-1718,423,"poi"],["Black Eagle",-2578,1372,"poi"],["Chuck's Tackle & Shot",-2143,-5533,"poi"],["Tactical Outlet Guns",-2018,2820,"poi"],["Richardson Hunting",-5569,-1451,"poi"],["Iron & Oak",-266,1837,"poi"],["Pawn & Gun",-759,651,"poi"],["Prestige Firearms",1675,1371,"poi"],["Zenon's Pawn Shop",-1118,1326,"poi"],["Vice City Gun & Pawn",-1251,642,"poi"],["Martez Empeños",-1220,131,"poi"],["Vice City Firearms",-1368,-599,"poi"],["Phil's Ammu-Nation",-1793,-2463,"poi"],["Barrage Gun Supply",-6416,-6344,"poi"],["Pawn & Gun",-6347,3365,"poi"],["Gellhorn Outfitters",-6743,4032,"poi"],["Hamlet Traders",-2574,-3051,"poi"],["Big Shots",-2324,-3397,"poi"],["Biff's Gun Supply",-3298,4243,"poi"],["Woodhatch",-6761,-96,"poi"],["Guns Aplenty!",-4836,-3368,"poi"],["Au Courant",-1200,-1748,"poi"],["Bellissima Hair Salon",-2810,752,"poi"],["Barnacle Beauties",-3203,-6686,"poi"],["Oomph!",1906,1618,"poi"],["Onyx Salon",-171,2186,"poi"],["Crosstown Cutz",-637,1194,"poi"],["Fabiola's Unisex Salon",-1214,1126,"poi"],["Salon Belle",-1307,810,"poi"],["Salon Pérez",-1054,150,"poi"],["Pearl Hair Salon",-6329,3282,"poi"],["Sara's Unisex Salon",-2562,-3403,"poi"],["Kurt's Barber Shop",-2572,-3550,"poi"],["Cpt. Starlings Barber",-2770,4338,"poi"],["Hair By Clair",-6942,175,"poi"],["A Better You",-1239,2905,"poi"],["L. S. Hair & Beauty",-4949,-3353,"poi"],["A&L Surf Mart",1942,1305,"poi"],["Sarena's Bargain Store",-6536,3609,"poi"],["The Rusty Anchor",-2258,-5261,"poi"],["Ledford Motorcycles",-5520,6952,"poi"],["Two Wheel Fury Motorsports",-2066,-2111,"poi"],["Dirt Merchants",-6409,2778,"poi"],["Hoopla Construction",1951,1722,"poi"],["Nola",-1313,-1646,"poi"],["Ferruccio Tucci",-167,4046,"poi"],["Ferruccio Tucci",-238,2211,"poi"],["Nola",-244,2163,"poi"],["Ferruccio Tucci",1843,692,"poi"],["Ferruccio Tucci",1585,1296,"poi"],["Nola",1669,1307,"poi"],["Ferruccio Tucci",-6948,369,"poi"],["Nola",-6886,284,"poi"],["Endzone",-171,-106,"poi"],["Eris",-203,398,"poi"],["Alpha Sports",-659,-283,"poi"],["Endzone",1888,1371,"poi"],["Alpha Sports",-154,3947,"poi"],["De'Luge Swimwear",1859,857,"poi"],["Endzone",1740,434,"poi"],["Alpha Sports",1590,247,"poi"],["Endzone",1578,211,"poi"],["Alpha Sports",1720,-154,"poi"],["Alpha Sports",1719,1182,"poi"],["Alpha Sports",1815,1308,"poi"],["Nifty Threads",-2683,-6112,"poi"],["Dr Froogal",-383,1814,"poi"],["Aline's Thrift Store",-1011,1425,"poi"],["Bargain World",-6366,2774,"poi"],["Hamlet Thrift",-2612,-3589,"poi"],["Suburban",-546,-37,"poi"],["Slinger",-760,-284,"poi"],["Slinger",-890,-1026,"poi"],["This / That",-240,3945,"poi"],["Slinger",-338,2097,"poi"],["This / That",-233,2314,"poi"],["Stock 305",-343,1774,"poi"],["This / That",1743,580,"poi"],["MID",1636,230,"poi"],["MID",1784,1363,"poi"],["Slinger",-1763,-2424,"poi"],["Quick Picks Mini Mart",-794,-278,"poi"],["Xero Gas Station",-1105,-880,"poi"],["Wells Rosa",-1266,-1772,"poi"],["Globe Oil + Hucks",-5756,6617,"poi"],["Delgado & Sons",-1840,367,"poi"],["RON Gas Station",-2762,917,"poi"],["RON Gas Station",-2067,1151,"poi"],["Key Lento Mini-Mart",-2805,-6301,"poi"],["Bunch Farms",-4005,5721,"poi"],["Alpha Gas Station",-5280,3586,"poi"],["247 Gas Station",-3380,2821,"poi"],["Xero Gas Station",-1421,2523,"poi"],["Xero Gas Station",-5313,1088,"poi"],["Xero Gas Station",-4098,-2360,"poi"],["Xero Gas Station",-6231,-790,"poi"],["Xero Gas Station",-3560,841,"poi"],["Xero Gas Station",-3636,730,"poi"],["Xero Gas + 247",943,2912,"poi"],["RON Gas Station",1648,1729,"poi"],["Xero Gas Station",159,4041,"poi"],["Trotman's",-1125,6479,"poi"],["Xero Gas Station",-1271,6341,"poi"],["247 Gas Station",-1432,6362,"poi"],["RON Gas Station",-66,1929,"poi"],["Xero Gas Station",-701,1156,"poi"],["XYZ Market",-785,987,"poi"],["LTD Gas Station",1612,116,"poi"],["¡Superprecios! Market",1800,43,"poi"],["Xero Gas Station",-620,1921,"poi"],["Vetiver Minimarket",-1001,1541,"poi"],["Blessed Market",-1101,1203,"poi"],["Xero Gas Station",-1287,996,"poi"],["Hugo's Quick-Mart",-889,888,"poi"],["Emilio's Auto Center",-1106,727,"poi"],["RON Gas Station",-1972,177,"poi"],["RON Gas Station",-1053,221,"poi"],["Xero Gas Station",-1567,-91,"poi"],["Tropik Haze",-1222,86,"poi"],["RON Gas Station",-1715,-1773,"poi"],["Xero Gas Station",-1671,-2181,"poi"],["Xero Gas Station",-6376,-6397,"poi"],["Leonida Truck Stop",-3282,-2954,"poi"],["Ramon's Groceries",-2590,-3289,"poi"],["Globe Oil",-2823,-3420,"poi"],["Righto Cash & Carry",-2754,-3357,"poi"],["Cane Grocery",-2789,4371,"poi"],["Xero Gas Station",-2656,4158,"poi"],["LTD Gas Station",-6844,539,"poi"],["Xero Gas Station",-6536,-184,"poi"],["Alpha Gas Station",-798,2942,"poi"],["Jim's Mini Mart",-5146,-3185,"poi"],["Poppers Convenience",-4931,-3427,"poi"],["Nola",1753,-159,"poi"],["Tucker's Citrus Farms",-3761,2953,"poi"],["Emerald Springs Store",-3999,2124,"poi"],["Perkins Deli",-294,164,"poi"],["Robinsons Bakery",-334,231,"poi"],["VIVI'S Vegan Deli",-294,117,"poi"],["VIVI'S Vegan Deli",-226,-79,"poi"],["Torreri Bread",-897,106,"poi"],["Torreri Bread",-547,43,"poi"],["Robusta Coffee",-817,-243,"poi"],["Mamma Cita's Cafe",-722,-213,"poi"],["Brewtiful Coffee Co",-501,-215,"poi"],["Mamma Cita's Cafe",-538,-446,"poi"],["Asian Fusion",-770,-565,"poi"],["Mezzasega Espresso",-901,-1091,"poi"],["Gino's Ice Cream",-988,-1012,"poi"],["Robusta Coffee",-937,-992,"poi"],["VIVI'S Vegan Deli",-1060,-1243,"poi"],["Sipster",-1249,-1614,"poi"],["Gino's Ice Cream",-1271,-1660,"poi"],["Mamma Cita's Cafe",-4098,2808,"poi"],["King Gator Adventure Golf",-3881,707,"poi"],["Perkins Deli",-212,4015,"poi"],["Brewtiful Coffee Co",-212,3976,"poi"],["Milk King",-173,4007,"poi"],["Robinsons Bakery",-296,2298,"poi"],["Sipster",-331,2306,"poi"],["Brewtiful Coffee Co",-340,1723,"poi"],["VIVI'S Vegan Deli",-254,1802,"poi"],["Perkins Deli",-393,1542,"poi"],["Perkins Deli",-429,870,"poi"],["Homeslice",-601,674,"poi"],["Robinsons Bakery",1419,1273,"poi"],["Milk King",1558,1265,"poi"],["Calypso Ave",1701,1252,"poi"],["Promenade Bistro",1743,546,"poi"],["Robusta Coffee",1786,473,"poi"],["Milk King",1632,310,"poi"],["Milk King",1931,-174,"poi"],["Aleja's Cafe",1705,1128,"poi"],["Gino's Ice Cream",1826,1356,"poi"],["Homeslice",1729,1047,"poi"],["Calypso Ave",-1048,1596,"poi"],["Aunt Zola's",-941,1314,"poi"],["Mezzasega Espresso",-1381,799,"poi"],["Los Bollos",-1205,688,"poi"],["Aleja's Cafe",-1235,215,"poi"],["Reggie's Soul Food",-1977,-1998,"poi"],["Mariana's Caféteria",-2595,-3180,"poi"],["Valentín's Cuisine",-2543,-3443,"poi"],["Lola's Cantina",-3197,4268,"poi"],["Mamma Cita's Cafe",-2736,4396,"poi"],["Sipster",-6960,461,"poi"],["Brewtiful Coffee Co",-6799,372,"poi"],["Sipster",-6804,204,"poi"],["Chang Thai & Sushi",-6701,-117,"poi"],["VIVI'S Vegan Deli",-1323,2903,"poi"],["Robusta Coffee",-4871,-3427,"poi"],["VIVI'S Vegan Deli",-6881,175,"poi"],["Simply Sound",-862,103,"poi"],["Tech Point",-694,-838,"poi"],["Cell Phone Zone",-736,894,"poi"],["ACPC",1777,906,"poi"],["Tech Point",1457,1320,"poi"],["Easy Electronics",1840,1197,"poi"],["Aural Expert",1571,519,"poi"],["Best Priced Electrics",-930,1639,"poi"],["Super Friki Inc.",-1247,286,"poi"],["Game Horde",-6372,3877,"poi"],["Zenith",-826,-558,"poi"],["Vice Seven Condos",-1025,-1013,"poi"],["Aichi",1481,2635,"poi"],["Y Hotel",1902,1584,"poi"],["Ajax Gym",1428,1747,"poi"],["Dynamix Fitness",-358,1508,"poi"],["Venus Fitness",1606,377,"poi"],["Thrillbilly Mud Club",-4774,4441,"poi"],["Hollow Earth Stall",-4764,2488,"poi"],["Basic Beach - Ocean Beach",2191,870,"poi"],["Basic Beach - Ocean Beach",2134,411,"poi"],["Uncle Jack's Liquor",-825,-969,"poi"],["One Stop Liquor",-3098,-6516,"poi"],["Three Sheets Liquor",-2471,-5975,"poi"],["Uncle Jack's Liquor",-396,1275,"poi"],["Ocean Beach Liquor",1667,395,"poi"],["Corked Wine Bank",1728,1015,"poi"],["Zak's Liquor",-750,1786,"poi"],["Discount Liquors",-1988,-2161,"poi"],["Palmis Liquor",-1070,1266,"poi"],["Lowballers Customs",-2248,291,"poi"],["Vice Auto Customs",-1605,388,"poi"],["Coastal Auto Care",-3099,-6619,"poi"],["Whisler Motorsport",-6434,2602,"poi"],["One Eyed Willie's",-1842,5653,"poi"],["Stockyard Speedshop",-252,1956,"poi"],["Vice Vinyl",-404,1682,"poi"],["Rideout Customs",-871,974,"poi"],["Euroform Automotive",-1155,-127,"poi"],["Wasteland Off-Road",-6301,4232,"poi"],["Capri Classic",-6628,-126,"poi"],["Pay 'n' Spray - Downtown",-627,-249,"poi"],["Pay 'n' Spray - Key Lento",-2484,-6050,"poi"],["Pay 'n' Spray - Grassrivers",-6300,-661,"poi"],["Pay 'n' Spray - Waning Sands",310,3751,"poi"],["Pay 'n' Spray - Millport",-1092,6524,"poi"],["Pay 'n' Spray - Stockyard",-443,1741,"poi"],["Pay 'n' Spray - La Perle",-1142,1214,"poi"],["Pay 'n' Spray - Salton",-1570,-1637,"poi"],["Pay 'n' Spray - Southwind",-6426,-6276,"poi"],["Pay 'n' Spray - Hamlet",-2967,-3446,"poi"],["Pay 'n' Spray - Ambrosia",-2709,4013,"poi"],["Pay 'n' Spray - Watson Bay",-4979,-3449,"poi"],["Pay 'n' Spray - Ocean Beach",1823,921,"poi"],["We Have Shoes",-563,-76,"poi"],["Flip Flop House",-2422,-5895,"poi"],["Podium Sports",-280,3969,"poi"],["Podium Sports",1459,1287,"poi"],["We Have Shoes",1572,1234,"poi"],["Callus",1764,627,"poi"],["We Have Shoes",-1176,58,"poi"],["Podium Sports",-1732,-2412,"poi"],["Callus",-6945,332,"poi"],["Griffin Range",-2318,1245,"poi"],["Rodgers Ranch",-5968,4545,"poi"],["Telegraphe",-324,159,"poi"],["Leroy's",-3166,-6662,"poi"],["Key Lento Kahuna",-2168,-5765,"poi"],["Billie's Gift Shop",-2378,-5858,"poi"],["Wonder Whale",-2942,-6400,"poi"],["Lost Mines Souvenirs",-6257,-696,"poi"],["Coastal Souvenirs",1809,512,"poi"],["Little Cuba Souvenirs",-1220,18,"poi"],["Podium Sports",-326,117,"poi"],["Island Dreams",-2006,-5708,"poi"],["Frontier Adventure Golf",-281,3736,"poi"],["The Inked Mermaid",-2126,-5477,"poi"],["Cross My Heart",-747,939,"poi"],["Black Spot Tattoo",1800,977,"poi"],["Twa Ponya Tattoo",-1062,1396,"poi"],["Hyper Ink",-1362,407,"poi"],["Freedom Tattoo",-6399,3631,"poi"],["Taco Bomb",-5233,3530,"poi"]]);
 $('geo').remove();
 function imageUrl(k){if((k==='roads'||k==='sat')&&window.innerWidth>840)k='hd-'+k;return k?'./img/'+encodeURIComponent(k)+'.webp':''}
 function photo(id){return imKeys[id]?imageUrl(imKeys[id][0]):''}
@@ -284,7 +284,7 @@ $('modal').addEventListener('close',()=>$('modal').classList.remove('wideImg'));
 const V=$('viewport'),canvas=$('ground'),ctx=canvas.getContext('2d'),panel=$('mpanel');
 const backing={},mwords=()=>($('mq').value.trim().split(/\s+/).map(normalize).filter(Boolean));
 let altMap='roads',current='car-0',mode='car',found=[],mw=0,mh=0,z=.18,xc=-300,yc=1150,activeStep=null,stack=[],viewMode='one',pendingFrame=0,routeMode=false,listLimit=45,hoverUsed=false;
-const pxScale=()=>Math.min(2,window.devicePixelRatio||1);
+const pxScale=()=>Math.min(3,window.devicePixelRatio||1);
 function loadGround(key){
 if(backing[key])return;
 let im=new Image();backing[key]=im;im.onload=()=>{draw();if(key==='roads' && im.naturalWidth && document.getElementById("list").children.length && mw>0 && document.querySelector('#markers button')){document.documentElement.classList.add('booted');const tmp=document.getElementById('paper');if(tmp)tmp.remove()}};im.onerror=()=>{if(im.src.indexOf('/hd-')>=0){im.src='./img/'+key+'.webp';return}delete backing[key];const notice=document.getElementById('loadingState');if(notice)notice.textContent='底图未加载，试试图文版';else toast('地图加载失败，请重试')};im.src=imageUrl(key)
@@ -306,15 +306,113 @@ if(!coords.length)return;
 let xx=coords.map(v=>v[0]),yy=coords.map(v=>v[1]),a=Math.min(...xx),b=Math.max(...xx),c=Math.min(...yy),d=Math.max(...yy);
 z=Math.min(.55,(mw-122)/(b-a||1),(mh-171)/(d-c||1));clampCam();xc=(a+b)/2;yc=(c+d)/2+17/z;draw()
 }
-function draw(){
-pendingFrame=0;if(!mw||!mh||!document.body.classList.contains('inmap'))return;clampCam();
+// The original game canvas covers 21504 x 24576 metres. Each index spans
+// 1536 metres at both raster levels, with a four-source-pixel apron.
+const tileCache=new Map(),tileErrors=new Map(),retryCount=new Map(),tilePending=new Set();
+const fillColors=['#86b6d3','#8ebbd6','#9cc4dd','#acd0e5','#ebe6d6','#e2ded6','#cfdfb4','#f2e4b8','#e4d8ac','#d9d4cc','#cac1b3','#fbfaf6','#fff','#f7c66b'];
+let wantedTiles=[],mapTimer=0,paintFrame=0,firstLoad=true,lastWanted='';
+function tileRedraw(){
+ if(!paintFrame)paintFrame=requestAnimationFrame(()=>{paintFrame=0;draw(true)})
+}
+function storeTile(k,t){
+ tileCache.set(k,t);retryCount.delete(k);tileErrors.delete(k);
+ let n=0;for(const tile of tileCache.values())n+=tile.weight;
+ for(const [id,tile] of tileCache){
+  if(n<=(mw<650?72:130))break;
+  if(!wantedTiles.some(v=>v.id===id)){n-=tile.weight;tileCache.delete(id)}
+ }
+ if(wantedTiles.some(v=>v.id===k))tileRedraw()
+}
+function requestTiles(){
+ mapTimer=0;
+ for(const v of wantedTiles){
+  if(tilePending.size>=6)break;
+  let k=v.id;
+  if(tileCache.has(k)||tilePending.has(k)||(tileErrors.get(k)||0)>Date.now())continue;
+  tilePending.add(k);
+  const finish=()=>{tilePending.delete(k);if(!mapTimer)requestTiles()};
+  const fail=()=>{
+   const tries=(retryCount.get(k)||0)+1,delay=tries===1?900:tries===2?3600:30000;
+   retryCount.set(k,tries);tileErrors.set(k,Date.now()+delay);finish();
+   if(tries<=2)setTimeout(()=>{if(!mapTimer&&wantedTiles.some(v=>v.id===k))requestTiles()},delay+30)
+  };
+  if(v.vector){
+    fetch('./tiles/'+k+'.json').then(r=>{if(!r.ok)throw Error('tile');return r.json()}).then(data=>{
+      const layers=[];for(let i=1;i<data.length;i+=2)layers.push([data[i],new Path2D(data[i+1])]);
+      storeTile(k,{bg:data[0],layers,weight:1});finish()
+    }).catch(fail)
+  }else{
+    const im=new Image();im.decoding='async';
+    im.onload=()=>{storeTile(k,{im,weight:im.width>600?4:1});finish()};
+    im.onerror=fail;im.src='./tiles/'+k+'.webp'
+  }
+ }
+}
+function drawVector(tile,ox,oy,scale){
+ ctx.setTransform(scale,0,0,scale,ox-8*scale,oy-8*scale);
+ ctx.fillStyle=fillColors[tile.bg];ctx.fillRect(0,0,528,528);
+ ctx.scale(.25,.25);ctx.lineJoin='round';
+ for(const [id,shape] of tile.layers){
+   const c=fillColors[id];
+   ctx.fillStyle=c;ctx.strokeStyle=c;ctx.lineWidth=5.8;
+   if(id<10)ctx.stroke(shape);
+   ctx.fill(shape,'evenodd');
+   if(id===10||id===12||id===13||id===11){
+     ctx.lineWidth=4*((id===11?.24:.46)+.55/scale);
+     ctx.strokeStyle=id===13?'#dc9b32':id===10?'#978c7b':id===11?'#d4cbbb':'#a59b8e';ctx.stroke(shape)
+   }
+ }
+}
+function detailTiles(tx,ty,ratio){
+ const density=z*ratio;
+ let next=[];
+ function layer(level,load){
+  const vector=level===7,side=vector?768:1536,sz=side*z;
+  const prefix=vector?'v-':(altMap==='roads'?'r':'s')+level+'-';
+  const x0=Math.max(0,Math.floor(-tx/sz)),x1=Math.min(vector?28:14,Math.ceil((mw-tx)/sz));
+  const y0=Math.max(0,Math.floor(-ty/sz)),y1=Math.min(vector?32:16,Math.ceil((mh-ty)/sz));
+  for(let j=y0;j<y1;j++)for(let i=x0;i<x1;i++){
+   let k=prefix+i+'-'+j,sx=tx+i*sz,sy=ty+j*sz;
+   if(load)next.push({id:k,vector,dist:Math.hypot(sx+sz/2-mw/2,sy+sz/2-mh/2)+(vector?0:sz*.55)});
+   const t=tileCache.get(k);if(!t)continue;
+   tileCache.delete(k);tileCache.set(k,t);
+   const left=Math.round(sx*ratio),top=Math.round(sy*ratio),w=Math.round((sx+sz)*ratio)-left,h=Math.round((sy+sz)*ratio)-top;
+   ctx.save();ctx.setTransform(1,0,0,1,0,0);
+   ctx.beginPath();ctx.rect(left,top,w,h);ctx.clip();
+   if(vector)drawVector(t,sx*ratio,sy*ratio,density*1.5);
+   else{
+    const pad=sz*ratio/256,dst=sz*ratio+2*pad;
+    ctx.imageSmoothingEnabled=true;
+    ctx.imageSmoothingQuality=density>.67?'low':'high';
+    ctx.drawImage(t.im,sx*ratio-pad,sy*ratio-pad,dst,dst)
+   }
+   ctx.restore()
+  }
+ }
+ // Use already-resident lower levels until the target tile is decoded.
+ const level=density>.314?6:density>.145?5:0;
+ const vectorOn=altMap==='roads' && z>=.49 && density>=.88 && typeof Path2D==='function' && location.protocol!=='file:';
+ if(level>0){
+   layer(5,level===5);if(level===6)layer(6,true);if(vectorOn)layer(7,true)
+ }
+ next.sort((a,b)=>a.dist-b.dist);
+ const signature=next.map(v=>v.id).join('|');
+ wantedTiles=next;
+ if(lastWanted!==signature){
+  lastWanted=signature;clearTimeout(mapTimer);mapTimer=setTimeout(requestTiles,firstLoad?20:78);firstLoad=false
+ }
+}
+
+function draw(layerOnly){
+if(layerOnly!==true)pendingFrame=0;if(!mw||!mh||!document.body.classList.contains('inmap'))return;clampCam();
 const pr=pxScale();ctx.setTransform(pr,0,0,pr,0,0);
 const base=backing[altMap];ctx.fillStyle=altMap==='sat'?'#0c232e':'#86b5d1';ctx.fillRect(0,0,mw,mh);
-const [tx,ty]=position([-14336,13312]);
+ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality="high";const [tx,ty]=position([-14336,13312]);
 if(base&&base.naturalWidth){
 const sx=Math.max(0,-tx),sy=Math.max(0,-ty),ww=Math.min(mw-tx,21504*z)-sx,hh=Math.min(mh-ty,24576*z)-sy,u=base.naturalWidth/(21504*z);
 if(ww>0&&hh>0)ctx.drawImage(base,sx*u,sy*u,ww*u,hh*u,tx+sx,ty+sy,ww,hh)
 }
+detailTiles(tx,ty,pr);
 const list=routeMode?routes[current].map((p,i)=>({id:current,p,i})):found.map(x=>({id:x.id,p:pins[x.id]}));
 const near=list.map(v=>{let [x,y]=position(v.p);return {...v,x,y,hot:routeMode?v.i===activeStep:v.id===current}}).filter(v=>v.x>0&&v.y>0&&v.x<mw&&v.y<mh).sort((a,b)=>Number(b.hot)-Number(a.hot)||Number(!imKeys[a.id])-Number(!imKeys[b.id]));
 const spots=[];
@@ -331,13 +429,15 @@ if(mpoint()&&pins[current]?.[2]&&!routeMode&&viewMode==='one'){
 const [x,y]=position(mpoint());ctx.beginPath();ctx.arc(x,y,Math.max(16,(pins[current][3]===2?450:76)*z),0,Math.PI*2);ctx.fillStyle='#ca2d581b';ctx.fill();ctx.strokeStyle='#a11b52b0';ctx.setLineDash([4,4]);ctx.stroke();ctx.setLineDash([])
 }
 for(const p of near){ctx.fillStyle=p.hot?'#cc265a':'#342946';ctx.beginPath();ctx.arc(p.x,p.y,p.hot?4:2.9,0,Math.PI*2);ctx.fill();ctx.lineWidth=1.4;ctx.strokeStyle='#fff';ctx.stroke()}
+if(layerOnly===true)return;
 const used=[];let labs='';
 for(const [name,X,Y,k] of labelData){
 const [x,y]=position([X,Y]);const isTown=k==='town'||k==='city';
-if(x<25||y<18||x>mw-25||y>mh-18||k==='county'&&z>.08||!isTown&&k!=='county'&&z<.09||k==='landmark'&&z<.22||k==='subcounty'&&z<.13||k==='water'&&z<.14)continue;
+if(k==='poi'&&z<.56||x<25||y<18||x>mw-25||y>mh-18||k==='county'&&z>.08||!isTown&&k!=='county'&&z<.09||k==='landmark'&&z<.22||k==='subcounty'&&z<.13||k==='water'&&z<.14)continue;
 let w=name.length*3.6+7;
+if(k==='poi'&&(x<w+6||x>mw-w-6||y<50||y>mh-30||x>mw-w-65&&y>mh-205))continue;
 if(used.some(p=>Math.abs(p[0]-x)<w+p[2]&&Math.abs(p[1]-y)<22)||spots.some(p=>Math.abs(p.x-x)<w+p.half&&Math.abs(p.y-p.height/2-y)<p.height/2+9))continue;
-used.push([x,y,w]);labs+='<span class="mlabel" style="left:'+x+'px;top:'+y+'px;font-size:'+(isTown?14:11)+'px">'+esc(name)+'</span>'
+used.push([x,y,w]);labs+='<span class="mlabel '+(k==='poi'?'minorPOI':'')+'" style="left:'+x+'px;top:'+y+'px;font-size:'+(isTown?14:k==="poi"?12:11)+'px">'+esc(name)+'</span>'
 }
 $('labels').innerHTML=labs;
 $('markers').innerHTML=spots.map(v=>{
